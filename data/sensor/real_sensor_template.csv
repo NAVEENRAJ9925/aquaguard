@@ -1,0 +1,5 @@
+ph,turbidity_ntu,temperature_c,surface_pressure_hpa,bottom_pressure_hpa,pressure_difference_hpa,turbidity_delta,temperature_delta,label
+7.1,12,28,1012,1018,6,0,0,safe
+6.3,45,32,1012,1026,14,6,1,moderate
+4.9,92,39,1010,1040,30,20,4,hazardous
+

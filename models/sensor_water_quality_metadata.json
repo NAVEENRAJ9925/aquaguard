@@ -1,0 +1,447 @@
+{
+  "model_type": "RandomForestClassifier",
+  "selection_metric": "highest cross_validation_accuracy_mean, then test_accuracy",
+  "features": [
+    "ph",
+    "turbidity_ntu",
+    "temperature_c",
+    "surface_pressure_hpa",
+    "bottom_pressure_hpa",
+    "pressure_difference_hpa",
+    "turbidity_delta",
+    "temperature_delta"
+  ],
+  "labels": [
+    "hazardous",
+    "moderate",
+    "safe"
+  ],
+  "test_accuracy": 0.8416666666666667,
+  "cross_validation_accuracy_mean": 0.8016666666666665,
+  "cross_validation_accuracy_std": 0.013333333333333329,
+  "best_params": {
+    "model__max_depth": 12,
+    "model__min_samples_leaf": 1,
+    "model__n_estimators": 150
+  },
+  "final_model_parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": 12,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 150,
+    "n_jobs": null,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "confusion_matrix_labels": [
+    "hazardous",
+    "moderate",
+    "safe"
+  ],
+  "confusion_matrix": [
+    [
+      100,
+      14,
+      2
+    ],
+    [
+      11,
+      98,
+      15
+    ],
+    [
+      3,
+      12,
+      105
+    ]
+  ],
+  "classification_report": {
+    "hazardous": {
+      "precision": 0.8771929824561403,
+      "recall": 0.8620689655172413,
+      "f1-score": 0.8695652173913043,
+      "support": 116.0
+    },
+    "moderate": {
+      "precision": 0.7903225806451613,
+      "recall": 0.7903225806451613,
+      "f1-score": 0.7903225806451613,
+      "support": 124.0
+    },
+    "safe": {
+      "precision": 0.860655737704918,
+      "recall": 0.875,
+      "f1-score": 0.8677685950413223,
+      "support": 120.0
+    },
+    "accuracy": 0.8416666666666667,
+    "macro avg": {
+      "precision": 0.8427237669354065,
+      "recall": 0.8424638487208008,
+      "f1-score": 0.8425521310259293,
+      "support": 360.0
+    },
+    "weighted avg": {
+      "precision": 0.8417585402486178,
+      "recall": 0.8416666666666667,
+      "f1-score": 0.8416716572843055,
+      "support": 360.0
+    }
+  },
+  "model_comparison": [
+    {
+      "model_type": "RandomForestClassifier",
+      "test_accuracy": 0.8416666666666667,
+      "cross_validation_accuracy_mean": 0.8016666666666665,
+      "cross_validation_accuracy_std": 0.013333333333333329,
+      "grid_search_best_score": 0.7965277777777777,
+      "best_params": {
+        "model__max_depth": 12,
+        "model__min_samples_leaf": 1,
+        "model__n_estimators": 150
+      },
+      "final_model_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 12,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 150,
+        "n_jobs": null,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "confusion_matrix_labels": [
+        "hazardous",
+        "moderate",
+        "safe"
+      ],
+      "confusion_matrix": [
+        [
+          100,
+          14,
+          2
+        ],
+        [
+          11,
+          98,
+          15
+        ],
+        [
+          3,
+          12,
+          105
+        ]
+      ],
+      "classification_report": {
+        "hazardous": {
+          "precision": 0.8771929824561403,
+          "recall": 0.8620689655172413,
+          "f1-score": 0.8695652173913043,
+          "support": 116.0
+        },
+        "moderate": {
+          "precision": 0.7903225806451613,
+          "recall": 0.7903225806451613,
+          "f1-score": 0.7903225806451613,
+          "support": 124.0
+        },
+        "safe": {
+          "precision": 0.860655737704918,
+          "recall": 0.875,
+          "f1-score": 0.8677685950413223,
+          "support": 120.0
+        },
+        "accuracy": 0.8416666666666667,
+        "macro avg": {
+          "precision": 0.8427237669354065,
+          "recall": 0.8424638487208008,
+          "f1-score": 0.8425521310259293,
+          "support": 360.0
+        },
+        "weighted avg": {
+          "precision": 0.8417585402486178,
+          "recall": 0.8416666666666667,
+          "f1-score": 0.8416716572843055,
+          "support": 360.0
+        }
+      }
+    },
+    {
+      "model_type": "GradientBoostingClassifier",
+      "test_accuracy": 0.8055555555555556,
+      "cross_validation_accuracy_mean": 0.7972222222222222,
+      "cross_validation_accuracy_std": 0.020786985482077427,
+      "grid_search_best_score": 0.8055555555555556,
+      "best_params": {
+        "model__learning_rate": 0.1,
+        "model__max_depth": 3,
+        "model__n_estimators": 100
+      },
+      "final_model_parameters": {
+        "ccp_alpha": 0.0,
+        "criterion": "friedman_mse",
+        "init": null,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "confusion_matrix_labels": [
+        "hazardous",
+        "moderate",
+        "safe"
+      ],
+      "confusion_matrix": [
+        [
+          101,
+          13,
+          2
+        ],
+        [
+          19,
+          85,
+          20
+        ],
+        [
+          3,
+          13,
+          104
+        ]
+      ],
+      "classification_report": {
+        "hazardous": {
+          "precision": 0.8211382113821138,
+          "recall": 0.8706896551724138,
+          "f1-score": 0.8451882845188284,
+          "support": 116.0
+        },
+        "moderate": {
+          "precision": 0.7657657657657657,
+          "recall": 0.6854838709677419,
+          "f1-score": 0.723404255319149,
+          "support": 124.0
+        },
+        "safe": {
+          "precision": 0.8253968253968254,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8455284552845529,
+          "support": 120.0
+        },
+        "accuracy": 0.8055555555555556,
+        "macro avg": {
+          "precision": 0.8041002675149015,
+          "recall": 0.8076133976022741,
+          "f1-score": 0.8047069983741767,
+          "support": 360.0
+        },
+        "weighted avg": {
+          "precision": 0.8034850181191644,
+          "recall": 0.8055555555555556,
+          "f1-score": 0.8033538424941804,
+          "support": 360.0
+        }
+      }
+    },
+    {
+      "model_type": "DecisionTreeClassifier",
+      "test_accuracy": 0.7916666666666666,
+      "cross_validation_accuracy_mean": 0.7655555555555555,
+      "cross_validation_accuracy_std": 0.01577229951842042,
+      "grid_search_best_score": 0.7652777777777777,
+      "best_params": {
+        "model__criterion": "gini",
+        "model__max_depth": 4,
+        "model__min_samples_leaf": 5
+      },
+      "final_model_parameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 4,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "confusion_matrix_labels": [
+        "hazardous",
+        "moderate",
+        "safe"
+      ],
+      "confusion_matrix": [
+        [
+          100,
+          14,
+          2
+        ],
+        [
+          23,
+          83,
+          18
+        ],
+        [
+          3,
+          15,
+          102
+        ]
+      ],
+      "classification_report": {
+        "hazardous": {
+          "precision": 0.7936507936507936,
+          "recall": 0.8620689655172413,
+          "f1-score": 0.8264462809917356,
+          "support": 116.0
+        },
+        "moderate": {
+          "precision": 0.7410714285714286,
+          "recall": 0.6693548387096774,
+          "f1-score": 0.7033898305084746,
+          "support": 124.0
+        },
+        "safe": {
+          "precision": 0.8360655737704918,
+          "recall": 0.85,
+          "f1-score": 0.8429752066115702,
+          "support": 120.0
+        },
+        "accuracy": 0.7916666666666666,
+        "macro avg": {
+          "precision": 0.7902625986642381,
+          "recall": 0.7938079347423063,
+          "f1-score": 0.7909371060372602,
+          "support": 360.0
+        },
+        "weighted avg": {
+          "precision": 0.7896783834966895,
+          "recall": 0.7916666666666666,
+          "f1-score": 0.7895698121430017,
+          "support": 360.0
+        }
+      }
+    },
+    {
+      "model_type": "LogisticRegression",
+      "test_accuracy": 0.8083333333333333,
+      "cross_validation_accuracy_mean": 0.7594444444444444,
+      "cross_validation_accuracy_std": 0.024381231397213012,
+      "grid_search_best_score": 0.7381944444444445,
+      "best_params": {
+        "model__C": 0.1,
+        "model__solver": "lbfgs"
+      },
+      "final_model_parameters": {
+        "C": 0.1,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 2000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "confusion_matrix_labels": [
+        "hazardous",
+        "moderate",
+        "safe"
+      ],
+      "confusion_matrix": [
+        [
+          98,
+          15,
+          3
+        ],
+        [
+          20,
+          85,
+          19
+        ],
+        [
+          3,
+          9,
+          108
+        ]
+      ],
+      "classification_report": {
+        "hazardous": {
+          "precision": 0.8099173553719008,
+          "recall": 0.8448275862068966,
+          "f1-score": 0.8270042194092827,
+          "support": 116.0
+        },
+        "moderate": {
+          "precision": 0.7798165137614679,
+          "recall": 0.6854838709677419,
+          "f1-score": 0.7296137339055794,
+          "support": 124.0
+        },
+        "safe": {
+          "precision": 0.8307692307692308,
+          "recall": 0.9,
+          "f1-score": 0.864,
+          "support": 120.0
+        },
+        "accuracy": 0.8083333333333333,
+        "macro avg": {
+          "precision": 0.8068343666341998,
+          "recall": 0.8101038190582127,
+          "f1-score": 0.8068726511049541,
+          "support": 360.0
+        },
+        "weighted avg": {
+          "precision": 0.8064999128385283,
+          "recall": 0.8083333333333333,
+          "f1-score": 0.8057905345993573,
+          "support": 360.0
+        }
+      }
+    }
+  ],
+  "training_note": "Starter model trained on generated data. Replace the CSV with real ESP32 sensor readings before using accuracy values in final reporting."
+}

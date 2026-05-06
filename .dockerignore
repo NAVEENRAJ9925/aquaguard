@@ -1,0 +1,7 @@
+__pycache__
+*.pyc
+.git
+backend/*.log
+backend/server*.log
+backend/server*.err.log
+backend/aquaguard.db

@@ -1,0 +1,13 @@
+{
+  "model_type": "MobileNetV2 transfer learning",
+  "labels": [
+    "clean_water",
+    "moderate_risk",
+    "hazardous_condition",
+    "biological_threat"
+  ],
+  "image_size": 224,
+  "final_train_accuracy": 0.8548387289047241,
+  "final_validation_accuracy": 0.9130434989929199,
+  "training_note": "Train with real or public underwater images before final evaluation."
+}
